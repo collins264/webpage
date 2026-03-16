@@ -11,16 +11,11 @@
     display: flex;
     justify-content: space-between;
     padding: 15px 50px;
-    padding-top: 60px;.
-    
-        
+    padding-top: 60px;.     
 }
 .nav-links {
      display: flex;
-    gap: 65px;
-     
-
-    
+    gap: 65px;  
 }
 .nav-links a{
     text-decoration: none;
@@ -198,11 +193,4 @@ footer{
     color: aqua;
     padding: 50px;
 }
-
-
-
-
-
-     
-
 
